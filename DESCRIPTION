@@ -1,0 +1,23 @@
+Package: transval
+Type: Package
+Title: Transfer Validation of Ecological Forecasts
+Version: 0.0.0.9000
+Authors@R: 
+    person("Tatiane", "Micheletti", email = "tatiane.micheletti@ufz.de", role = c("aut", "cre"))
+Description: Builds and checks the data splits that decide how a forecast model is
+    validated: validation on later years (predictive validation), on places withheld
+    from model building, on units never seen in training, and the usual random split
+    as the reference. All regimes of one split share the same pool of cases, the same
+    test cases and the same training size, so differences between them reflect how
+    the evaluation was organised and not how much data it used. Every split passes
+    hard leakage gates before any model is trained. The package also generates
+    the experiment plan, stores and audits split manifests, and analyses the
+    resulting losses with the forecast year as the independent unit. It contains
+    no modelling code: any model can be trained on the splits.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.0.0)
+Imports: data.table (>= 1.14.0), stats, utils
+Suggests: testthat (>= 3.0.0), MASS, sf, blockCV, lme4
+Config/testthat/edition: 3

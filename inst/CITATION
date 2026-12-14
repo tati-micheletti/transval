@@ -1,0 +1,10 @@
+# How to cite transval. Please cite the package whenever you use it in a publication (the license cannot require this; the citation request is part of the package).
+bibentry(
+  bibtype = "Manual",
+  title   = "transval: Transfer Validation of Ecological Forecasts",
+  author  = person("Tatiane", "Micheletti"),
+  year    = "2026",
+  note    = paste("R package version", meta$Version),
+  # url and doi: to be added when the repository and the Zenodo record exist
+  textVersion = paste0("Micheletti, T. (2026). transval: Transfer Validation of Ecological Forecasts. R package version ", meta$Version, ".")
+)
