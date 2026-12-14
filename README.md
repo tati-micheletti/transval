@@ -37,6 +37,10 @@ pl <- generatePlan(idx, startYear = 2001, endYear = 2012, minTrainYears = 4L, ho
                    minTrain = 100L, minVal = 20L, minTest = 10L, minTrainFraction = 0.5, minValLaterBlocks = 5L,
                    regimes = c("LaterYears", "RandomSplit", "RandomBlocks", "LaterYearsBlocks", "LeakyRandom"))
 head(pl$plan)                                        # one row per model to train
+# before launching anything: compare the plan with what the design says it must contain
+a <- auditPlan(pl, expected = list(nModels = nrow(pl$plan), horizons = 1:2, levels = c(1, 2), blockKm = 50))
+a                                                    # one row per item: expected, observed, pass
+attr(a, "allPass")                                   # TRUE only when every item passed
 ```
 
 ## Analysing results: one table, documented columns

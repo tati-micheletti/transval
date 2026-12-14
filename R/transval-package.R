@@ -20,4 +20,4 @@ utils::globalVariables(c(".", ".N", ".SD", ":=", "row", "set", "unit", "year", "
   "ok", "k", "w", "b", "se", "Feature", "resid", "x", "y", "trainShare", "epochsRun", "epochCap", "numberOfCovariates", "nTrain", "nVal", "nTest",
   "nUnitsTrain", "nUnitsTest", "testLossCal", "valLossCal", "valLossBest", "testLossMean", "trainLossBest", "bestEpoch", "optGapTainted", "optimism_RandomSplit",
   "optimism_LaterYears", "optimism_LeakyRandom", "Optimism_RandomSplit_minus_LeakyRandom", "capBound", "windowLength", "lossType", "RandomSplit", "added", "scope",
-  "estimate", "rn", "I2", "e", "s", "splitSeed", "groupId", "modelName", "modelSeed", "stratum", "groupKey"))
+  "estimate", "rn", "I2", "e", "s", "splitSeed", "groupId", "modelName", "modelSeed", "stratum", "groupKey", "nTrainS", "V1"))
